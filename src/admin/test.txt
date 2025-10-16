@@ -1,0 +1,193 @@
+const [itineraries, setItineraries] = useState([
+  {
+    id: 1,
+    title: "Tokyo & Kyoto Highlights",
+    image: "https://images.unsplash.com/photo-1549692520-acc6669e2f0c?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0",
+    desc: "A 7-day cultural journey exploring Japan’s vibrant city life, ancient temples, and beautiful landscapes.",
+    rating: 4.9,
+    beforeyfly: {
+      passport: "Valid passport required with at least 6 months validity.",
+      visa: "Visa-free entry for many countries, check requirements.",
+      vaccination: "No mandatory vaccines, but recommended: Routine immunizations."
+    },
+    things2know: {
+      bestTime: "March to May (Cherry Blossom) or October to November (Autumn)",
+      language: "Japanese (English understood in major cities)",
+      currency: "Japanese Yen (¥)"
+    },
+    itinerary: {
+      days: [
+        {
+          day: 1,
+          activities: [
+            {
+              time: "09:00 AM",
+              title: "Arrival in Tokyo",
+              description: "Check-in at hotel and freshen up.",
+              icon: "🏨"
+            },
+            {
+              time: "12:00 PM",
+              title: "Shibuya Crossing & Hachiko Statue",
+              description: "Explore the busiest pedestrian crossing and the famous Hachiko memorial.",
+              icon: "🚦"
+            },
+            {
+              time: "07:00 PM",
+              title: "Dinner in Shinjuku",
+              description: "Enjoy ramen and izakaya food in Shinjuku district.",
+              icon: "🍜"
+            }
+          ]
+        },
+        {
+          day: 2,
+          date: "2025-10-11",
+          activities: [
+            {
+              time: "08:30 AM",
+              title: "Meiji Shrine Visit",
+              description: "Morning walk and cultural experience at Meiji Shrine.",
+              icon: "⛩️"
+            },
+            {
+              time: "02:00 PM",
+              title: "Akihabara Tour",
+              description: "Explore anime, gaming, and tech shops.",
+              icon: "🎮"
+            },
+            {
+              time: "06:00 PM",
+              title: "Tokyo Skytree",
+              description: "View the city skyline from the tallest tower in Japan.",
+              icon: "🗼"
+            }
+          ]
+        }
+      ],    },
+    budget: {
+      total: "¥180,000",
+      breakdown: {
+        flights: "¥70,000",
+        accommodation: "¥50,000",
+        food: "¥30,000",
+        activities: "¥30,000"
+      }
+    },
+    packinglist: {
+      essentials: ["Passport", "JR Rail Pass", "Travel insurance"],
+      clothing: ["Comfortable walking shoes", "Light jacket", "Casual wear"],
+      extras: ["Camera", "Portable WiFi", "Power bank"]
+    }  }
+]);
+
+
+
+{
+    "title": "asdad",
+    "image": "asdasd",
+    "desc": "asdasdsad",
+    "rating": 0,
+    "destination": "asdasd",
+    "activities": [
+        {
+            "name": "asdsad",
+            "icon": "Coffee"
+        },
+        {
+            "name": "asdasdasd",
+            "icon": "Coffee"
+        },
+        {
+            "name": "asdasd",
+            "icon": "Coffee"
+        }
+    ],
+    "beforeyfly": {
+        "adsasd": "asd",
+        "asdasda": "asdasd",
+        "asdasd": "asdasd",
+        "asdsad": "asdasdsadasd"
+    },
+    "things2know": {
+        "asdasda": "asdasdasd",
+        "asfasf": "afafs"
+    },
+    "itinerary": {
+        "tripTitle": "asdad",
+        "startDate": "2025-09-20",
+        "endDate": "2025-09-22",
+        "days": [
+            {
+                "day": 1,
+                "date": "2025-09-20",
+                "activities": [
+                    {
+                        "time": "12",
+                        "title": "asdsad",
+                        "description": "asdsad",
+                        "icon": "Coffee"
+                    },
+                    {
+                        "time": "asdsa",
+                        "title": "asdasdasd",
+                        "description": "asdasdasd",
+                        "icon": "Coffee"
+                    }
+                ]
+            },
+            {
+                "day": 2,
+                "date": "2025-09-21",
+                "activities": [
+                    {
+                        "time": "asdsa",
+                        "title": "asdasd",
+                        "description": "asdasd",
+                        "icon": "Coffee"
+                    }
+                ]
+            }
+        ],
+        "notes": ""
+    },
+    "budget": {
+        "total": "¥0",
+        "breakdown": {
+            "flights": "¥0",
+            "accommodation": "¥0",
+            "food": "¥0",
+            "activities": "¥0"
+        }
+    },
+    "packinglist": {
+        "essentials": [],
+        "clothing": [],
+        "extras": [
+            "asfasfasf",
+            "asfasfasfas"
+        ]
+    },
+    "createdAt": "2025-09-20T06:12:27.915Z"
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+{"id":"6","package_name":"Manali - 4D3N","no_of_days":"4","package_description":"Manali - 4D3N","locations":"KULLU, MANALI, SOLANG VALLEY, ATAL TUNNEL, KASOL","package_price":"17899.00","discount_price":"12899.00","overview":"Embark on a captivating 4-day journey through the enchanting landscapes of Manali, where each day unveils a unique facet of this Himalayan haven. Immerse yourself in the snow-kissed beauty of Solang Valley, wander through the bohemian charm of Old Manali, and revel in the adrenaline of Kullu River rafting. On the added third day, discover the tranquil allure of Kasol, where nature and serenity unite, completing your unforgettable gataway in the heart of the mountains. #ManaliMagic #AdventureAwaits #NatureEscape","highlight":"Breathtaking Panoramic Views of the Himalayas in Manali. \\\r\nManali's Rich Heritage: Ancient Temples and Cultural Treasures. \\\r\nThrill-Seeking Adventures: River Rafting in Kullu and Solang Valley. \\\r\nWinter Wonderland: Solang Valley's Snow Adventure Playground. \\\r\nCulinary Haven in Kasol: Flavors and Ambiance in the Mountains","accommodation":"Classic 3 Star Hotel","meals":"Breakfast & Dinner","transportation":"Basic sedan or hatchback with standard seating capacity","itinerary":"a:4:{i:0;a:2:{s:5:\"title\";s:37:\"Arrival in Manali - Local Sightseeing\";s:11:\"description\";s:392:\"Arrive at Manali Bus Stand.\\\r\nPickup and transfer to your hotel for check-in.\\\r\nFreshen up and relax at the hotel.\\\r\nExplore Local Sightseeing at old Manali.\\\r\nVisit important temples in the area such as Hadimba Temple and Vashisht Temple.\\\r\nEnjoy the scenic beauty and the vibrant atmosphere of Mall Road in Old Manali.\\\r\nDinner at the Hotel.\\\r\nRest and prepare for the next day's adventure.\";}i:1;a:2:{s:5:\"title\";s:36:\"Explore Solang Valley &  Atal Tunnel\";s:11:\"description\";s:415:\"Breakfast at the hotel.\\\r\nOff to Solang Valley known for its landscapes and adventure activities.\\\r\nAdventure activities like paragliding, zorbing, ATV Rides, Yak Riding, Snow Scooter Rides, skiing etc (depending on the season).\\\r\nExplore Atal Tunnel one of the longest tunnels in the world.\\\r\nEnjoy the scenic drive and marvel at the engineering marvel.\\\r\nReturn to the hotel for relaxation.\\\r\nDinner at the Hotel.\";}i:2;a:2:{s:5:\"title\";s:25:\"Explore Kasol & Manikaran\";s:11:\"description\";s:339:\"Breakfast at the hotel.\\\r\nExplore Kasol: Visit the charming village of Kasol known for its scenic beauty and hippie culture.\\\r\nSpend time by the Parvati River.\\\r\nVisit Manikaran: Explore Manikaran Sahib Gurudwara and the Langar. Manikaran is famous for its natural hot springs.\\\r\nReturn to the hotel in Manali and have dinner at the hotel.\";}i:3;a:2:{s:5:\"title\";s:22:\"Explore Kullu & Naggar\";s:11:\"description\";s:388:\"Check out and Have breakfast from the Hotel.\\\r\nOff to Kullu known for its beautiful landscapes and river views. \\\r\nVisit Naggar: Explore Naggar Castle.\\\r\nEnjoy the adventure activities like River rafting in beas river, Hot Air Ballon, Paragliding etc.\\\r\nExplore local markets and shop for traditional Kullu shawls and handicrafts.\\\r\nDrop to Manali Bus stand.\\\r\nOvernight journey to Delhi.\";}}","cost_includes":"Accommodation: Information on the types of hotels available, including the duration of the stay (number of nights) and the types of rooms offered. \\Meals: Breakfast & Dinner. \\Transportation: Coverage of transportation such as Pickup & Drop, and travel between destinations.\\\r\nTaxes and Service Charges: All relevant taxes and service fees.","cost_excludes":"Personal Expenses: Items like souvenirs, snacks, or extra beverages not covered.\\\r\nMeals, activities, and entry tickets that are not specified by Travel Buddy.\\\r\nVehicle upgrade during snowfall or unforeseen circumstances.","faqs":"a:5:{i:0;a:2:{s:8:\"question\";s:125:\"Is the temperature in Manali too low for kids, especially during winter, and how can families prepare for a comfortable stay?\";s:6:\"answer\";s:1065:\"Manali’s winter temperatures can drop significantly, especially from December to February. While the snowy landscape is enchanting, it’s crucial to ensure kids are adequately prepared.\r\nClothing: Dress children in layers, including thermal wear, insulated jackets, gloves, and hats, to keep them warm in sub-zero temperatures.\r\nAccommodation: Choose family-friendly accommodations with heating facilities to ensure a cozy and comfortable stay.\r\nOutdoor Activities: Limit exposure to extreme cold and plan outdoor activities during milder parts of the day. Ensure children are properly bundled up when engaging in snow play or winter sports.\r\nHealth Precautions: Be mindful of potential health concerns due to the cold. Carry necessary medications, and consult with a pediatrician if you have concerns about your child’s ability to handle the cold weather.\r\nTravel Season: If traveling with young children, consider visiting during the milder months of spring or autumn when temperatures are more moderate, making it a more comfortable experience for families.\";}i:1;a:2:{s:8:\"question\";s:102:\"Why is lunch not included in the Manali travel package, and what are the reasons behind this decision?\";s:6:\"answer\";s:204:\"By not including lunch, we encourage travelers to venture out and discover the culinary scene in Manali independently. This adds to the overall experience of exploring the destination at one’s own pace.\";}i:2;a:2:{s:8:\"question\";s:33:\"Can I explore Old Manali on foot?\";s:6:\"answer\";s:124:\"Absolutely! Old Manali is best explored on foot, allowing you to soak in its bohemian vibes, quaint cafes, and unique shops.\";}i:3;a:2:{s:8:\"question\";s:38:\"What is the best time to visit Manali?\";s:6:\"answer\";s:231:\"The ideal time to visit Manali is from March to June during the summer when the weather is pleasant and perfect for sightseeing and outdoor activities. October to February is also popular for those who enjoy snow and winter sports.\";}i:4;a:2:{s:8:\"question\";s:39:\"What are the top attractions in Manali?\";s:6:\"answer\";s:211:\"Popular spots include Hadimba Temple, Solang Valley, Rohtang Pass, Vashisht Hot Springs, and the Mall Road. Additionally, nearby places like the Atal Tunnel, Naggar Castle, and Manikaran are also worth visiting.\";}}","map_link":"<iframe src=\"https:\/\/www.google.com\/maps\/embed?pb=!1m14!1m8!1m3!1d53995.06407574476!2d77.18712!3d32.239472!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39048708163fd03f%3A0x8129a80ebe5076cd!2sManali%2C%20Himachal%20Pradesh!5e0!3m2!1sen!2sin!4v1707317020286!5m2!1se","package_image":"upload\/WhatsApp Image 2024-08-25 at 1.08.24 PM (1).jpeg","trending":"1","category_id":"3"},

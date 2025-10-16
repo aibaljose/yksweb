@@ -1,0 +1,653 @@
+/* Itinerary Styles */
+.itinerary-container {
+  padding: 20px;
+}
+
+.dashboard-header {
+  margin-bottom: 24px;
+}
+
+.dashboard-header h1 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--dark);
+}
+
+.dashboard-header p {
+  color: var(--gray);
+  font-size: 0.95rem;
+  margin-top: 4px;
+}
+
+/* Table styling */
+.table-data {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 20px;
+  width: 100%;
+}
+
+.order {
+  flex-grow: 1;
+  flex-basis: 100%;
+  max-width: 100%;
+  background: var(--white);
+  padding: 24px;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  grid-gap: 16px;
+  margin-bottom: 16px;
+}
+
+.head h3 {
+  font-weight: 600;
+  color: var(--dark);
+  font-size: 1.1rem;
+}
+
+.add-itinerary {
+  border: none;
+  outline: none;
+  height: 36px;
+  padding: 0 16px;
+  border-radius: var(--radius-sm);
+  color: var(--white);
+  background: var(--primary);
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.add-itinerary:hover {
+  background: var(--primary-dark);
+}
+
+/* Itinerary table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead th {
+  font-weight: 600;
+  text-align: left;
+  padding: 16px 12px;
+  color: var(--dark);
+  border-bottom: 1px solid var(--light-gray);
+  font-size: 0.9rem;
+}
+
+tbody tr {
+  border-bottom: 1px solid var(--light-gray);
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+tbody tr:hover {
+  background-color: rgba(59, 130, 246, 0.05);
+}
+
+tbody td {
+  padding: 12px;
+  font-size: 0.95rem;
+  color: var(--dark-gray);
+  vertical-align: middle;
+}
+
+.title-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.itinerary-thumbnail {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-sm);
+  object-fit: cover;
+}
+
+.no-data {
+  text-align: center;
+  padding: 24px;
+  color: var(--gray);
+  font-style: italic;
+}
+
+.itinerary-row {
+  transition: all 0.2s ease;
+}
+
+.itinerary-row:hover {
+  transform: translateY(-2px);
+}
+
+/* Rating */
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Action buttons */
+.actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-start;
+}
+
+.edit-btn, .delete-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-sm);
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.edit-btn:hover {
+  background: rgba(59, 130, 246, 0.1);
+  color: var(--primary);
+}
+
+.delete-btn:hover {
+  background: rgba(239, 68, 68, 0.1);
+  color: var(--danger);
+}
+
+/* Modal */
+.itinerary-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1500;
+  padding: 20px;
+  overflow: hidden;
+}
+
+.modal-content {
+  background: var(--background);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  width: 100%;
+  max-width: 800px;
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+}
+
+.modal-header {
+  padding: 20px;
+  border-bottom: 1px solid var(--light-gray);
+  display: flex;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  background: var(--background);
+  z-index: 10;
+}
+
+.modal-header h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  flex-grow: 1;
+  margin-right: 20px;
+  color: var(--dark);
+}
+
+.close-btn {
+  background: transparent;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  cursor: pointer;
+  color: var(--gray);
+  transition: all 0.2s ease;
+}
+
+.close-btn:hover {
+  background: rgba(107, 114, 128, 0.1);
+  color: var(--dark);
+}
+
+.modal-body {
+  padding: 20px;
+}
+
+/* Itinerary Banner */
+.itinerary-banner {
+  margin-bottom: 24px;
+}
+
+.itinerary-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  margin-bottom: 16px;
+}
+
+.itinerary-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.destination, .date-range, .rating {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--gray);
+  font-size: 0.9rem;
+}
+
+.itinerary-description {
+  color: var(--dark-gray);
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+/* Activities */
+.itinerary-activities {
+  margin-bottom: 24px;
+}
+
+.itinerary-activities h3 {
+  font-size: 1.1rem;
+  margin-bottom: 12px;
+  font-weight: 600;
+  color: var(--dark);
+}
+
+.activity-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.activity-tag {
+  display: flex;
+  align-items: center;
+  padding: 6px 12px;
+  background: var(--white);
+  border-radius: var(--radius-sm);
+  gap: 8px;
+  border: 1px solid var(--light-gray);
+}
+
+.activity-tag .icon {
+  font-size: 1.2rem;
+}
+
+.activity-tag .name {
+  font-size: 0.9rem;
+  color: var(--dark-gray);
+}
+
+/* Itinerary Sections */
+.itinerary-sections {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.section {
+  background: var(--white);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  box-shadow: var(--shadow-sm);
+}
+
+.section h3 {
+  font-size: 1.1rem;
+  margin-bottom: 16px;
+  font-weight: 600;
+  color: var(--dark);
+}
+
+.info-list {
+  list-style: none;
+  padding: 0;
+}
+
+.info-list li {
+  margin-bottom: 10px;
+  color: var(--dark-gray);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.info-list li strong {
+  color: var(--dark);
+  font-weight: 600;
+  display: inline-block;
+  min-width: 120px;
+}
+
+/* Day by Day Itinerary */
+.itinerary-details {
+  margin-bottom: 24px;
+}
+
+.itinerary-details h3 {
+  font-size: 1.1rem;
+  margin-bottom: 16px;
+  font-weight: 600;
+  color: var(--dark);
+}
+
+.day-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.day-card {
+  background: var(--white);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.day-header {
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--light-gray);
+  background: rgba(59, 130, 246, 0.05);
+}
+
+.day-header h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--dark);
+}
+
+.day-activities {
+  padding: 16px;
+}
+
+.activity-item {
+  display: grid;
+  grid-template-columns: auto auto 1fr;
+  gap: 14px;
+  padding: 12px 10px;
+  border-bottom: 1px solid var(--light-gray);
+}
+
+.activity-item:last-child {
+  border-bottom: none;
+}
+
+.activity-item .time {
+  color: var(--gray);
+  font-size: 0.85rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.activity-item .icon {
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.activity-content h5 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--dark);
+  margin-bottom: 4px;
+}
+
+.activity-content p {
+  font-size: 0.9rem;
+  color: var(--dark-gray);
+}
+
+/* Budget */
+.total-budget {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--dark);
+  margin-bottom: 16px;
+}
+
+.budget-breakdown {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.budget-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px dashed var(--light-gray);
+}
+
+.budget-item:last-child {
+  border-bottom: none;
+}
+
+.budget-item .label {
+  color: var(--dark-gray);
+  font-size: 0.9rem;
+}
+
+.budget-item .value {
+  font-weight: 500;
+  color: var(--dark);
+  font-size: 0.9rem;
+}
+
+/* Packing List */
+.packing-categories {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 16px;
+}
+
+.category h4 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--dark);
+  margin-bottom: 8px;
+}
+
+.category ul {
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+.category li {
+  font-size: 0.9rem;
+  color: var(--dark-gray);
+  margin-bottom: 4px;
+}
+
+/* Notes */
+.notes-section {
+  margin-bottom: 24px;
+}
+
+.note-card {
+  background: rgba(245, 158, 11, 0.1);
+  border-left: 4px solid var(--warning);
+  padding: 16px;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.note-card svg {
+  color: var(--warning);
+  flex-shrink: 0;
+}
+
+.note-card p {
+  color: var(--dark-gray);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* Modal Actions */
+.modal-actions {
+  display: flex;
+  gap: 16px;
+  justify-content: flex-end;
+  margin-top: 24px;
+}
+
+.primary-btn, .danger-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 8px 16px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.primary-btn {
+  background: var(--primary);
+  color: white;
+}
+
+.primary-btn:hover {
+  background: var(--primary-dark);
+}
+
+.danger-btn {
+  background: rgba(239, 68, 68, 0.1);
+  color: var(--danger);
+}
+
+.danger-btn:hover {
+  background: var(--danger);
+  color: white;
+}
+
+/* Edit Form */
+.edit-form {
+  padding: 0 20px 20px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--dark);
+  margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--light-gray);
+  background: var(--background);
+  color: var(--dark);
+  font-size: 0.95rem;
+}
+
+.form-group textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.form-row {
+  /* display: grid; */
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.form-actions {
+  margin-top: 24px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.cancel-btn, .save-btn {
+  padding: 8px 16px;
+  border-radius: var(--radius-sm);
+  font-weight: 500;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.cancel-btn {
+  background: transparent;
+  border: 1px solid var(--light-gray);
+  color: var(--gray);
+}
+
+.cancel-btn:hover {
+  background: var(--light);
+  color: var(--dark);
+}
+
+.save-btn {
+  background: var(--primary);
+  color: white;
+  border: none;
+}
+
+.save-btn:hover {
+  background: var(--primary-dark);
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .itinerary-sections {
+    grid-template-columns: 1fr;
+  }
+  
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+  
+  .modal-content {
+    max-width: 100%;
+  }
+  
+  .activity-item {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  
+  .activity-item .time {
+    font-weight: 600;
+  }
+}
